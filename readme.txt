@@ -1,0 +1,1 @@
+SmartPLS 4 was used for the estimation.
